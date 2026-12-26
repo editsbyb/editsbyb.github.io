@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhavesh — Professional Video Editor</title>
+  <meta name="description" content="I turn raw footage into scroll-stopping stories for creators and brands. Watch my showreel, browse 42 edits and book your next video.">
+  <meta name="theme-color" content="#fafafe">
+  <meta property="og:title" content="Bhavesh — Professional Video Editor">
+  <meta property="og:image" content="studio.webp">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="studio.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#home" aria-label="Bhavesh home"><i></i>BHAVESH</a>
+  <nav id="navigation" aria-label="Main">
+    
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="actions">
+    <button class="theme" aria-label="Switch to light mode" title="Switch color theme"><i data-icon="sun"></i></button>
+    <a class="btn primary talk" href="#contact">Let's talk <i data-icon="upRight"></i></a>
+    <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><i data-icon="menu"></i></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="home" aria-label="Introduction">
+  <div class="wrap hero">
+   <div class="intro">
+    <div class="available"><i></i>Available for new projects</div>
+    <h1>Hi, I’m<br><span>Bhavesh.</span></h1>
+    <p>A <strong>video editor</strong> turning raw footage into scroll-stopping stories for creators and brands.</p>
+    <div class="actions">
+     <button class="btn primary" id="reel"><i data-icon="play"></i>Watch showreel</button>
+     <a class="btn outlined" href="#work">View work <i data-icon="down"></i></a>
+    </div>
+   </div>
+   <div class="world">
+    <div id="stage" tabindex="0" role="group" aria-label="Interactive 3D studio. Drag or use arrow keys to rotate. Tap a character or press Space to interact. Press C in Studio to take a crew photo.">
+     <img src="studio.webp" class="poster" alt="Three little robots with headphones, a camera and a handheld game">
+     <div class="reaction" aria-live="polite"></div>
+    </div>
+    <div class="toolbar">
+     <div class="dock" role="group" aria-label="Choose a 3D scene">
+      <button data-mode="0" aria-pressed="true"><i data-icon="studio"></i> Studio</button>
+      <button data-mode="1" aria-pressed="false"><i data-icon="walk"></i> Walk</button>
+      <button data-mode="2" aria-pressed="false"><i data-icon="game"></i> Arcade</button>
+     </div>
+     <button id="pause" class="circle" aria-label="Pause motion"><i data-icon="pause"></i></button>
+    </div>
+    <div class="hint"><i data-icon="rotate"></i><span>Drag to rotate · Tap a character</span></div>
+   </div>
+  </div>
+ </section>
+ <div class="stats"><div class="wrap">
+   <div><b>50M<span>+</span></b>Organic views</div>
+   <div><b>42<span>+</span></b>Published edits</div>
+   <div><b>82<span>%</span></b>Avg. hook retention</div>
+   <div><b>4K<span> / </span>24fps</b>Cinema delivery</div>
+ </div></div>
+ <section id="work" class="wrap block">
+   <div class="eyebrow">Selected work</div>
+   <div class="heading"><h2>Featured reels<span>.</span></h2><a href="#archive" class="link">Browse all 42 edits <i data-icon="down"></i></a></div>
+   <div class="cards" id="featured"></div>
+   <div class="archive" id="archive">
+    <div class="heading"><h3>Project archive</h3><div class="filters">
+      <label><i data-icon="filter"></i><select id="niche" aria-label="Filter by niche"><option value="">All niches</option></select></label>
+      <label><select id="length" aria-label="Filter by length"><option value="">All lengths</option><option value="Short">Short</option><option value="Long">Long</option></select></label>
+      <label><i data-icon="search"></i><input type="search" id="search" placeholder="Search edits" aria-label="Search edits"></label>
+    </div></div>
+    <div id="projects" class="cards"></div>
+    <div class="more"><span id="result" aria-live="polite"></span><button class="btn outlined" id="more">Load more <i data-icon="plus"></i></button><button id="reset" class="link">Reset filters</button></div>
+   </div>
+ </section>
+ <section id="services" class="wrap block">
+   <div class="eyebrow">The craft</div>
+   <div class="heading"><h2>Services<span>.</span></h2><a href="#contact" class="link">Book an edit <i data-icon="upRight"></i></a></div>
+   <div id="offerings"></div>
+ </section>
+ <section id="about" class="wrap block">
+   <div class="about">
+    <div>
+      <div class="eyebrow">Behind the edit</div>
+      <h2>I'm Bhavesh<span>.</span><br>Story comes first.</h2>
+      <p id="bio"></p>
+      <div class="available"><i></i>Available for new projects</div>
+      <a class="link" id="follow" target="_blank" rel="noopener">Follow @trrimora<i data-icon="upRight"></i></a>
+    </div>
+    <div class="film" aria-label="Interactive 3D film reel">
+      <div id="model"></div>
+      <button class="spin" aria-label="Spin film reel"><i data-icon="rotate"></i> Spin reel</button>
+    </div>
+   </div>
+   <div class="reach"><div>25M+<small>Reels & Shorts reach</small></div><div>15M+<small>Talking head edits</small></div><div>10M+<small>Commercial & YouTube views</small></div></div>
+   <div id="kit"><h3>My edit kit</h3><div class="tools"></div></div>
+ </section>
+ <section id="process" class="wrap block">
+   <div class="eyebrow">How we get there</div>
+   <div class="heading"><h2>The process<span>.</span></h2><span class="status">24h check-ins</span></div>
+   <div class="steps"></div>
+ </section>
+ <section id="reviews" class="wrap block">
+   <div class="eyebrow">Client reviews</div>
+   <div class="heading"><h2>Creator feedback<span>.</span></h2><div class="actions">
+     <button id="reviewPrev" class="circle" aria-label="Previous review"><i data-icon="left"></i></button>
+     <button id="reviewNext" class="circle" aria-label="Next review"><i data-icon="right"></i></button></div>
+   </div>
+   <div class="reviews"></div>
+ </section>
+ <section id="faq" class="wrap block">
+   <div><div class="eyebrow">Good to know</div><h2>FAQ<span>.</span></h2></div>
+   <div id="questions"></div>
+ </section>
+ <section id="contact"><div class="wrap block">
+   <img class="cameo" src="studio.webp" alt="" loading="lazy">
+   <div class="eyebrow">Available for new projects</div>
+   <h2>Let's talk<span>.</span></h2>
+   <p>Share your raw footage or brief and let's cut something worth watching to the end.</p>
+   <div class="actions">
+    <a class="btn primary" id="whatsapp" target="_blank" rel="noopener">WhatsApp <i data-icon="upRight"></i></a>
+    <a class="btn outlined" id="instagram" target="_blank" rel="noopener">DM on Instagram <i data-icon="upRight"></i></a>
+   </div>
+   <a class="email link" href="mailto:editsbyb.work@gmail.com">editsbyb.work@gmail.com <i data-icon="mail"></i></a>
+ </div></section>
+</main>
+<footer class="wrap"><span>© 2026 Bhavesh</span><a href="#kit">Edit kit</a><a href="#process">Process</a><div class="social"></div><a href="#home" class="link">Back to top <i data-icon="up"></i></a></footer>
+<dialog id="player" aria-labelledby="videoName">
+ <div class="playerBar"><span class="status" id="videoInfo"></span><button class="circle" id="close" aria-label="Close player"><i data-icon="close"></i></button></div>
+ <div id="screen"></div>
+ <div class="playerBar"><h3 id="videoName"></h3><div class="actions">
+  <button class="circle" id="prevVideo" aria-label="Previous video"><i data-icon="left"></i></button>
+  <button class="circle" id="nextVideo" aria-label="Next video"><i data-icon="right"></i></button>
+ </div></div>
+ <a class="link" id="drive" target="_blank" rel="noopener">Open in Google Drive <i data-icon="upRight"></i></a>
+</dialog>
+<dialog id="photo" aria-label="Crew photo">
+ <img id="print" alt="Your 3D studio snapshot">
+ <div class="actions">
+  <button id="back" class="btn outlined">Back</button>
+  <a id="save" download="bhavesh-crew.png" class="btn primary">Save photo <i data-icon="down"></i></a>
+ </div>
+</dialog>
+</body></html>
